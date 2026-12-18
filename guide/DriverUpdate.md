@@ -9,15 +9,14 @@
   
 - [`Nabu-WinInstaller.zip`](https://github.com/Kumar-Jy/Windows-in-NABU-Without-PC/releases/tag/Nabu-WinInstaller)
 
-- Full battery (takes approx. 3.5hrs)
+- Atlist 50% Battery recommanded.
   
 
 ## Driver Update
-- Boot to Windows and remove encryption (if storage is encrypted)
 
-- reboot back to Android (do not switch off / force reboot)
+- If you are in Windows then must reboot back to Android (do not switch off / force reboot)
 
-- Download Wininstaller.zip
+- Download latest Wininstaller.zip
   
 - Boot to modded TWRP Recovery.
   
